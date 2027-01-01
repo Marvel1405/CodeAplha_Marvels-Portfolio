@@ -1,163 +1,299 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Marvel's World Empire</title>
-    <link rel="icon" href="./Public/marvels-world.jpeg" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Marvel's World Empire — Kalu Marvelous</title>
+    <link rel="icon" href="./Public/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="./style/style.css" />
-    <style>
-    </style>
   </head>
-
   <body>
-    <nav>
-      <h2>Marvel's World Empire</h2>
+    <nav class="navbar">
+      <a href="#" class="brand">
+        <img
+          src="./Public/logo.png"
+          alt="Marvel's World Empire logo"
+          class="brand-logo"
+          onerror="this.style.display='none'"
+        />
+        <span>Marvel's World Empire</span>
+      </a>
 
-      <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#projects">Projects</a></li>
-      </ul>
-
-      <button onclick="theme()">☀️</button>
+      <div class="nav-actions">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+        </ul>
+        <button
+          type="button"
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Toggle color theme"
+          onclick="theme()"
+        >
+          ☀️
+        </button>
+      </div>
     </nav>
 
-    <div class="hero">
-      <div>
-        <img src="./Public/hero.png" alt="Marvelous Photo" />
+    <header class="hero">
+      <div class="hero-inner">
+        <div class="avatar-halo">
+          <img
+            src="./Public/hero.png"
+            alt="Kalu Marvelous portrait"
+            class="avatar-img"
+          />
+        </div>
+
         <h1>Hello, I'm <span>Kalu Marvelous</span></h1>
-        <p>
-          A passionate Frontend Developer, UI Designer & Web developer who loves
-          turning ideas into digital experiences. Always eager to learn, grow,
-          and create clean, user-friendly interfaces.
+        <div class="role-badge">
+          Frontend Developer • UI/UX Designer • Web Developer
+        </div>
+
+        <p class="hero-subtitle">
+          A passionate Frontend Developer, UI Designer &amp; Web Developer who
+          loves turning ideas into digital experiences. Always eager to learn,
+          grow, and create clean, user-friendly interfaces.
         </p>
-        <!-- Link to open a PDF in a new tab -->
-        <a href="./File/MARVELOUS KALU.pdf" class="btn" target="_blank"
-          >View Curriculum Vitae</a
-        >
 
-        <!-- Link that forces a download (using the download attribute) -->
-        <a href="./File/MARVELOUS KALU.pdf" class="btn" download
-          >Download Curriculum Vitae</a
-        >
+        <div class="hero-cta">
+          <a
+            href="./File/MARVELOUS KALU.pdf"
+            class="btn btn-primary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>📄</span> View Curriculum Vitae
+          </a>
+          <a
+            href="./File/MARVELOUS KALU.pdf"
+            class="btn btn-secondary"
+            download
+          >
+            <span>⬇️</span> Download Curriculum Vitae
+          </a>
+        </div>
       </div>
-    </div>
+    </header>
 
-    <section id="about">
-      <h2>About Me</h2>
-      <p>
-        I bridge the gap between intuitive design and clean, responsive code. As
-        a software engineer specializing in frontend development, web
-        development, and UI/UX design, I don’t just build user interfaces I
-        engineer digital experiences that look stunning and perform seamlessly.
-        My background in software engineering gives me a distinct advantage: I
-        understand the underlying logic of applications. This allows me to
-        design with technical feasibility in mind and write frontend code that
-        honors the exact pixel-perfect intent of the design. I thrive in the
-        space where creativity meets technical execution.
-      </p>
-      <br />
-      <h2>What I Do.</h2>
-      <p>
-        <ul>
-          <li>
-            UI/UX Design: I craft user-centric wireframes, interactive prototypes,
-            and clean user journeys. My focus is on accessibility, modern
-            minimalist aesthetics, and ensuring that navigation feels natural and
-            intuitive.
-          </li>
-          <li>
-            Frontend & Web Development: I translate design concepts into
-            high-performance web applications using HTML, CSS, JavaScript, and
-            modern web frameworks. I build with a strong emphasis on clean
-            architecture, semantic layout, and cross-browser compatibility.
-          </li>
-          <li>
-            Responsive & Mobile-First Engineering: Every digital product I build
-            is optimized for speed and fluidity across all screen sizes. I also
-            utilize advanced low-code platforms like FlutterFlow to rapidly
-            prototype and deploy feature-rich mobile and web applications.
-          </li>
-        </ul>
-      </p>
-      <br />
-      <h2>My Philosophy</h2>
-      <p>
-        My approach to design and development is rooted in the belief that
-        technology should be both functional and beautiful. I strive to create
-        digital experiences that are not only visually appealing but also
-        intuitive, accessible, and efficient. By staying abreast of the latest
-        trends and technologies, I ensure that my work remains relevant and
-        impactful.
-      </p>
-    </section>
-
-    <section id="projects">
-      <h2>Projects</h2>
-
-      <div class="projects">
-        <div class="card" id="">
-          <a href="https://marve-land-healthcare.netlify.app/">
-            <h3>Marve-Land HealthCare</h3>
-            <p>Responsive EMR Platform.</p>
-          </a>
-        </div>
-        <div class="card">
-          <a href="https://orthocare.netlify.app/">
-            <h3>Ortho Care</h3>
-            <p>Responsive Orthopedic Platform.</p>
-          </a>
-        </div>
-        <div class="card">
-          <a href="https://cyber-chess.netlify.app/">
-            <h3>Cyber Chess</h3>
-            <p>Responsive Chess Game.</p>
-          </a>
-        </div>
-        <div class="card">
-          <a href="https://cyber-shopper.netlify.app/">
-            <h3>Cyber Shopper</h3>
-            <p>Responsive E-commerce Platform.</p>
-          </a>
-        </div>
-        <div class="card">
-          <a href="https://christmas-me.netlify.app/">
-            <h3>Christmas Me</h3>
-            <p>Responsive Christmas Website.</p>
-          </a>
+    <main>
+      <section id="about" class="section">
+        <div class="panel about-panel">
+          <h2>About Me</h2>
+          <p>
+            I bridge the gap between intuitive design and clean, responsive
+            code. As a software engineer specializing in frontend development,
+            web development, and UI/UX design, I don’t just build user
+            interfaces—I engineer digital experiences that look stunning and
+            perform seamlessly. My background in software engineering gives me a
+            distinct advantage: I understand the underlying logic of
+            applications. This allows me to design with technical feasibility in
+            mind and write frontend code that honors the exact pixel-perfect
+            intent of the design. I thrive in the space where creativity meets
+            technical execution.
+          </p>
         </div>
 
-        <div class="card">
-          <a href="https://findanexpert.netlify.app/">
-            <h3>Find An Expert Application</h3>
-            <p>Modern Find An Expert Application.</p>
-          </a>
-        </div>
-        <!-- <div class="card">
-          <a href="http://127.0.0.1:5500/Music%20Player/index.html">
-            <h3>Music Player</h3>
-            <p>Audio player with controls.</p>
-          </a>
-        </div>
-        <div class="card">
-          <a href="http://127.0.0.1:5500/Image%20Gallery/index.html">
-            <h3>Image Gallery</h3>
-            <p>Responsive Image gallery viewer.</p>
-          </a>
-        </div> -->
-      </div>
-    </section>
+        <div class="section-block">
+          <h2>What I Do</h2>
+          <div class="services-grid">
+            <article class="service-card">
+              <div class="service-icon" aria-hidden="true">🎨</div>
+              <h3>UI/UX Design</h3>
+              <p>
+                I craft user-centric wireframes, interactive prototypes, and
+                clean user journeys. My focus is on accessibility, modern
+                minimalist aesthetics, and ensuring that navigation feels
+                natural and intuitive.
+              </p>
+            </article>
 
-    <a href="https://wa.me/+2347040231362" class="whatsapp-float" target="_blank">
+            <article class="service-card">
+              <div class="service-icon" aria-hidden="true">&lt;/&gt;</div>
+              <h3>Frontend &amp; Web Development</h3>
+              <p>
+                I translate design concepts into high-performance web
+                applications using HTML, CSS, JavaScript, and modern web
+                frameworks. I build with a strong emphasis on clean
+                architecture, semantic layout, and cross-browser compatibility.
+              </p>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon" aria-hidden="true">📱</div>
+              <h3>Responsive &amp; Mobile-First Engineering</h3>
+              <p>
+                Every digital product I build is optimized for speed and
+                fluidity across all screen sizes. I also utilize advanced
+                low-code platforms like FlutterFlow to rapidly prototype and
+                deploy feature-rich mobile and web applications.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <blockquote class="philosophy-card">
+          <div class="philosophy-label">“ My Philosophy</div>
+          <p>
+            My approach to design and development is rooted in the belief that
+            technology should be both functional and beautiful. I strive to
+            create digital experiences that are not only visually appealing but
+            also intuitive, accessible, and efficient. By staying abreast of the
+            latest trends and technologies, I ensure that my work remains
+            relevant and impactful.
+          </p>
+        </blockquote>
+      </section>
+
+      <section id="projects" class="section">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+          <a
+            href="https://marve-land-healthcare.netlify.app/"
+            class="project-card"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="project-thumb thumb-healthcare">
+              <span>EMR Portal</span>
+            </div>
+            <div class="project-body">
+              <h3>Marve-Land HealthCare</h3>
+              <p>Responsive EMR Platform.</p>
+              <div class="project-meta">
+                <div class="tags">
+                  <span class="tag">React</span>
+                  <span class="tag">Tailwind</span>
+                </div>
+                <span class="project-link">View Project →</span>
+              </div>
+            </div>
+          </a>
+
+          <a
+            href="https://orthocare.netlify.app/"
+            class="project-card"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="project-thumb thumb-ortho">
+              <span>Ortho Care</span>
+            </div>
+            <div class="project-body">
+              <h3>Ortho Care</h3>
+              <p>Responsive Orthopedic Platform.</p>
+              <div class="project-meta">
+                <div class="tags">
+                  <span class="tag">Web UI</span>
+                  <span class="tag">Responsive</span>
+                </div>
+                <span class="project-link">View Project →</span>
+              </div>
+            </div>
+          </a>
+
+          <a
+            href="https://cyber-chess.netlify.app/"
+            class="project-card"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="project-thumb thumb-chess">
+              <span>Cyber Chess</span>
+            </div>
+            <div class="project-body">
+              <h3>Cyber Chess</h3>
+              <p>Responsive Chess Game.</p>
+              <div class="project-meta">
+                <div class="tags">
+                  <span class="tag">JavaScript</span>
+                  <span class="tag">Game UI</span>
+                </div>
+                <span class="project-link">View Project →</span>
+              </div>
+            </div>
+          </a>
+
+          <a
+            href="https://cyber-shopper.netlify.app/"
+            class="project-card"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="project-thumb thumb-shopper">
+              <span>Storefront</span>
+            </div>
+            <div class="project-body">
+              <h3>Cyber Shopper</h3>
+              <p>Responsive E-commerce Platform.</p>
+              <div class="project-meta">
+                <div class="tags">
+                  <span class="tag">React</span>
+                  <span class="tag">E-Commerce</span>
+                </div>
+                <span class="project-link">View Project →</span>
+              </div>
+            </div>
+          </a>
+
+          <a
+            href="https://christmas-me.netlify.app/"
+            class="project-card"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="project-thumb thumb-christmas">
+              <span>Holiday Web</span>
+            </div>
+            <div class="project-body">
+              <h3>Christmas Me</h3>
+              <p>Responsive Christmas Website.</p>
+              <div class="project-meta">
+                <div class="tags">
+                  <span class="tag">HTML</span>
+                  <span class="tag">CSS</span>
+                </div>
+                <span class="project-link">View Project →</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <a
+      href="https://wa.me/2347040231362"
+      class="whatsapp-float"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
       <img
         src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
         alt="WhatsApp"
       />
       <span>Contact me</span>
     </a>
-    <footer>
+
+    <footer class="footer">
       <p>&copy; 2027 Marvel's World Empire. All rights reserved.</p>
+      <div class="footer-links">
+        <a
+          href="https://github.com/Marvel1405"
+          target="_blank"
+          rel="noopener noreferrer"
+          >GitHub</a
+        >
+        <a href="mailto:kalu.marvel2018@gmail.com">Email</a>
+      </div>
     </footer>
+
     <script src="./script/script.js"></script>
   </body>
 </html>
